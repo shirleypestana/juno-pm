@@ -2,11 +2,13 @@
 
 ## Prototype link
 
-[Juno’s Escalation Brief — Open demo](https://lanka-dream-salvador-pushing.trycloudflare.com/)
+[Offline prototype HTML](./juno-escalation-brief.html)
 
-Built with Codex.
+Download the HTML file using GitHub’s “Download raw file” button, then open
+it in a browser. The prototype is self-contained and uses fictional data;
+no server, login, or live integrations are required.
 
-**Availability:** This is a temporary Cloudflare link. It works while the local preview server and sharing connection remain running on my computer.
+![Juno prototype preview](./preview.jpg)
 
 ## What it demonstrates
 
