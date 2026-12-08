@@ -215,7 +215,50 @@ If the source identity or account cannot be established, show an explanatory fai
 
 ## Eval plan
 
-_Stub. Module 6 fills this in: golden set, pass thresholds, and regression cadence for the verification gate above._
+### Status
+
+The human evaluation rubric is defined, but evaluations have not yet been
+run. The prototype uses a prepared brief and fictional records; it does not
+demonstrate live synthesis quality or production reliability.
+
+### Human evaluation
+
+Use [Juno’s human evaluation rubric](../05-evals/human-rubric.md).
+
+During the proposed pilot, a PM and support escalation manager would
+independently review ten outputs weekly: six randomly selected and four
+involving missing sources, conflicting evidence, partial results, or
+user complaints. Calibrate first by scoring the same three examples.
+
+An output passes only when all four Yes/No checks pass, usefulness scores
+at least 4/5, and no deal-breaker occurs. The weekly target is at least
+9 of 10 outputs passing, with zero deal-breakers.
+
+A partial result may pass for honestly handling missing evidence.
+Passing the rubric never overrides a publication block for unresolved
+critical gaps.
+
+### Regression checks
+
+Before a functional pilot, assemble a fixed, versioned set of test cases
+and expected outcomes. Include ordinary escalations, missing or stale
+sources, conflicting reports, ambiguous accounts, unsupported causes,
+access restrictions, and attempted publication without approval.
+
+Planned automated checks cover the four required sections, the word
+limit, citation references, explicit source-read failures, and publication
+approval. Human review checks whether evidence actually supports the
+claims and whether important information has been omitted.
+
+Rerun the fixed cases after changes to the model, prompt, retrieval,
+tool behavior, or permissions, and before releasing those changes.
+
+### Failure response
+
+A confirmed hallucination, unauthorized disclosure, unfair treatment,
+unauthorized action, or hidden critical evidence gap fails the evaluation.
+Pause the affected workflow, investigate, and rerun the relevant cases
+after the fix before resuming.
 
 ## Out of scope
 
